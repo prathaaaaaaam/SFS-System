@@ -1,0 +1,36 @@
+===================================================
+    SAMPLE TEST FILE
+===================================================
+
+This is a test file for the Secure File Sharing System.
+
+File Purpose:
+- Testing upload functionality
+- Testing encryption/decryption
+- Testing self-destruct features
+- Testing file integrity verification
+
+Instructions:
+1. Upload this file to test the system
+2. Set appropriate expiry time and download limits
+3. Download and verify the content matches
+4. Test self-destruct by waiting for expiry or reaching download limit
+
+Security Features Being Tested:
+✓ AES-256 Encryption
+✓ RSA Key Exchange
+✓ SHA-256 Hash Integrity
+✓ Self-Destructing Files
+✓ Secure Storage
+
+Sample Data:
+-----------
+Project: Secure File Sharing System
+Date: 2026-02-02
+Classification: Test Document
+Status: Active
+
+This file contains no sensitive information and is safe for testing purposes.
+
+End of test file.
+===================================================
